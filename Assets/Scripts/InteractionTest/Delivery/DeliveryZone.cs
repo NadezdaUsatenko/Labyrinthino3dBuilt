@@ -2,16 +2,11 @@ using UnityEngine;
 
 public class DeliveryZone : MonoBehaviour
 {
-    public void OnTriggerEnter(Collider other)
+    private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
-        {
-            CarryItem item = other.GetComponentInChildren<CarryItem>();
+        if (!other.CompareTag("Player"))
+            return;
 
-            if(item != null)
-            {
-                item.Deliver();
-            }
-        }
+        CarryItem.TryDeliverCurrent();
     }
 }

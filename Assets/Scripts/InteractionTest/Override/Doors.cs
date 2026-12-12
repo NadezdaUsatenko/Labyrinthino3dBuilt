@@ -13,16 +13,14 @@ public class Doors : InteractableObject
 
     public override void Interact()
     {
-       SceneManager.LoadScene( _nextScene );
+        if (!_isUnLocked)
+            return;
+
+        SceneManager.LoadScene(_nextScene);
     }
 
     public void UnLockDoor()
     {
         _isUnLocked = true;
-    }
-
-    public override void Highlight(bool active)
-    {
-
     }
 }

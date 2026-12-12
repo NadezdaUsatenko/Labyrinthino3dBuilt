@@ -14,9 +14,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MiniGame/WaterRoom.unity
     guid: dc97ac1f37d52db4b91f353b59064b26
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/TTT.unity
     guid: 79918aea93a9dd64994a6be892c5e4e7
+  - enabled: 1
+    path: Assets/Scenes/MiniGame/Jumper.unity
+    guid: 4bbe38c16de6754499f90b80e43cd3e7
+  - enabled: 1
+    path: Assets/Scenes/MiniGame/ColorTrans.unity
+    guid: 1e6db6871ee995641b638d3a6e179bed
+  - enabled: 1
+    path: Assets/Scenes/MiniGame/ExtremeBasketball.unity
+    guid: 6ec582cd2a17dc140b1fd553131f4ab2
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
   m_UseUCBPForAssetBundles: 0
